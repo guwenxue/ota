@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<OTA>
+	<VERSION value="T9_V3.00_20260626" />
+	<OTA_URL value="https://raw.githubusercontent.com/guwenxue/ota/refs/heads/test/ota/T9_V3.00_20260626.zip" />
+	<MODEL value="szbj" />
+	<MD5 value="7a4a24c4009f5eb6bbc9230ed62b805c" />
+</OTA>
+ 
